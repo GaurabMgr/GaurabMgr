@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I'm Gaurab 👋<br><br>💻 BIT Student<br>🌱 Currently learning Python, C++, Git & GitHub<br>🚀 Interested in Software Development and Problem Solving<br>📚 Building projects to improve my coding skills every day.
+Hi, I'm Gaurab <br><br>💻 BIT Student<br>
 
 
 ## 🌐 Socials:
