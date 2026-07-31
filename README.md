@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi, I'm Gaurab <br><br>💻 BIT Student<br>
+Hi, I'm Gaurab <br><br>💻 BIT Student<br>🏫 Amrit Campus, TU
 
 
 ## 🌐 Socials:
